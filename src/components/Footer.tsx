@@ -55,13 +55,13 @@ export default function Footer() {
                 <div className="w-10 h-10 bg-gradient-to-r from-teal-500/20 to-blue-500/20 rounded-full flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
                   <Phone className="w-5 h-5" />
                 </div>
-                <span>1-800-LENS-LINK</span>
+                <span>+233209156282</span>
               </div>
               <div className="flex items-center text-gray-300 hover:text-white transition-colors duration-300 group">
                 <div className="w-10 h-10 bg-gradient-to-r from-teal-500/20 to-blue-500/20 rounded-full flex items-center justify-center mr-4 group-hover:scale-110 transition-transform duration-300">
                   <MapPin className="w-5 h-5" />
                 </div>
-                <span>San Francisco, CA</span>
+                <span>Accra, Ghana</span>
               </div>
             </div>
           </div>
